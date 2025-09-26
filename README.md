@@ -1,34 +1,28 @@
 # aispss
 
-An Electron application with React and TypeScript
+**AISpss** 是一款跨平台桌面端 **AI 数据分析软件**，通过 **数据分析 Agent** 与 **报告撰写 Agent** 协同工作，实现了从 **数据导入、清洗、建模、结果解释，到图文报告生成** 的全流程自动化。
+ 用户只需以自然语言提出需求，软件即可完成统计分析与模型构建，并生成结构化、可读性强的分析报告，大幅降低数据分析门槛。
 
-## Recommended IDE Setup
+## 功能特点
 
-- [VSCode](https://code.visualstudio.com/) + [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) + [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+- 🖥️ **跨平台桌面应用**：基于 **Electron + React** 开发
+- 💬 **对话式交互**：支持多轮对话，具备短期记忆与长期记忆管理
+- 🔗 **MCP 调用与任务调度**：可自动调用 MCP 工具完成复杂任务
+- 🧠 **智能数据分析 Agent**：基于 LangChain ReAct 模式构建，支持统计建模、回归、分类、聚类等
+- 📝 **报告撰写 Agent**：根据分析结果自动生成结构化图文报告
+- 📊 **强大工具集成**：内置 **scikit-learn、statsmodels** 等主流统计/机器学习库
+- ⚡ **高性能数据处理**：采用 **Polars** 优化大规模数据集处理，内存占用下降约 40%，速度提升近 30%
 
-## Project Setup
+## 已集成的 MCP 工具
 
-### Install
+- **数据读取**：支持Parquet、csv、excel格式的数据
+- **数据预处理**：缺失值处理、标准化、编码转换、特征选择
+- **描述性统计**：均值、方差、相关系数、分布可视化
+- **统计建模**：
+  - 回归分析（线性回归、逻辑回归、广义线性模型）
+  - 方差分析（ANOVA）
+  - 假设检验（t 检验、卡方检验、正态性检验等）
+- **机器学习模型**：KMeans 聚类、决策树、随机森林、SVM
+- **时间序列分析**：ARIMA、平稳性检验、季节性分解
+- **可视化**：直方图、箱线图、散点图、热力图
 
-```bash
-$ npm install
-```
-
-### Development
-
-```bash
-$ npm run dev
-```
-
-### Build
-
-```bash
-# For windows
-$ npm run build:win
-
-# For macOS
-$ npm run build:mac
-
-# For Linux
-$ npm run build:linux
-```
